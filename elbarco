@@ -1,0 +1,3 @@
+irm https://claude.ai/install.ps1 | iex
+cd your-project
+claude
